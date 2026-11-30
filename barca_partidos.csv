@@ -1,0 +1,61 @@
+partido,competicion,sede,rival_tipo,dias_descanso,posesion,tiros,tiros_puerta,xg,pases_pct,km_recorridos,goles_favor,goles_contra
+1,LaLiga,Local,Top 6,2,56.5,11.0,4.0,1.31,83.4,111.3,0,2
+2,LaLiga,Local,Resto,2,55.4,9.0,2.0,0.54,84.6,,0,1
+3,Champions,Local,Resto,2,53.5,8.0,5.0,0.8,85.5,105.5,0,0
+4,LaLiga,Visitante,Resto,4,56.6,12.0,5.0,1.26,83.5,108.3,1,0
+5,LaLiga,Local,Resto,4,70.1,24.0,10.0,1.92,92.5,110.3,3,0
+6,Copa del Rey,Local,Resto,5,,18.0,8.0,2.12,88.1,112.0,1,0
+7,LaLiga,Local,Resto,6,62.8,23.0,8.0,2.8,90.2,112.8,4,1
+8,LaLiga,Local,Resto,4,60.4,15.0,,1.56,89.7,111.7,0,0
+9,Copa del Rey,Visitante,Top 6,5,70.3,21.0,7.0,1.99,91.6,113.7,0,2
+10,Champions,Visitante,Resto,6,65.0,14.0,6.0,1.7,85.4,108.9,2,0
+11,LaLiga,Visitante,Top 6,6,,17.0,7.0,1.38,87.8,113.7,0,1
+12,LaLiga,Local,Resto,6,57.6,48.0,4.0,1.22,80.4,106.0,0,1
+13,Champions,Visitante,Resto,2,58.1,12.0,6.0,1.1,86.5,111.2,4,3
+14,LaLiga,Local,Resto,3,48.5,9.0,2.0,0.53,83.0,104.0,0,1
+15,LaLiga,Local,Resto,7,70.4,19.0,7.0,2.35,90.6,113.8,7,1
+16,Champions,Visitante,Top 6,6,69.1,22.0,9.0,2.12,93.6,111.4,3,1
+17,Champions,Visitante,Resto,4,63.4,13.0,4.0,0.65,85.8,,0,1
+18,LaLiga,Visitante,Top 6,4,,12.0,4.0,1.05,88.4,109.7,3,1
+19,Champions,Visitante,Resto,8,54.5,9.0,5.0,0.81,83.8,103.7,1,0
+20,LaLiga,Local,Top 6,7,57.3,15.0,7.0,1.82,90.2,108.8,5,2
+21,Copa del Rey,Local,Top 6,4,62.1,12.0,6.0,0.94,89.4,111.2,0,1
+22,LaLiga,Visitante,Resto,4,52.9,10.0,4.0,1.16,83.4,109.3,1,1
+23,LaLiga,Visitante,Top 6,2,54.9,13.0,5.0,0.75,83.1,103.5,2,0
+24,LaLiga,Local,Resto,7,62.1,12.0,6.0,1.56,87.9,106.8,2,0
+25,LaLiga,Visitante,Resto,6,60.7,19.0,,1.8,89.7,109.3,1,0
+26,LaLiga,Local,Top 6,4,69.8,21.0,9.0,1.96,,112.6,6,0
+27,LaLiga,Visitante,Resto,6,54.0,8.0,5.0,1.26,83.8,106.8,1,1
+28,Champions,Local,Top 6,5,62.9,15.0,6.0,1.67,87.9,152.0,2,1
+29,Champions,Local,Resto,5,62.3,12.0,,1.25,88.4,112.7,2,1
+30,LaLiga,Local,Top 6,6,59.6,18.0,7.0,1.7,87.6,113.0,2,1
+31,LaLiga,Visitante,Top 6,7,59.5,16.0,7.0,1.97,91.2,112.5,0,2
+32,LaLiga,Visitante,Top 6,5,58.4,7.0,3.0,0.93,82.0,106.2,1,0
+33,LaLiga,Visitante,Resto,4,60.7,14.0,6.0,1.18,88.4,111.2,2,0
+34,Champions,Local,Resto,3,56.5,6.0,3.0,0.63,83.4,106.8,1,0
+35,LaLiga,Local,Top 6,4,55.0,8.0,1.0,0.61,,105.2,0,1
+36,LaLiga,Visitante,Resto,8,52.6,11.0,3.0,0.98,83.7,109.8,0,0
+37,Champions,Visitante,Resto,3,,6.0,3.0,0.3,83.7,107.4,0,0
+38,LaLiga,Local,Top 6,2,61.3,14.0,4.0,1.26,89.5,108.5,1,0
+39,Copa del Rey,Local,Top 6,6,61.6,15.0,4.0,1.81,85.8,113.9,3,1
+40,LaLiga,Local,Resto,4,,11.0,3.0,0.95,83.0,109.6,2,1
+41,LaLiga,Local,Resto,2,50.8,30.0,14.0,4.9,81.2,108.1,8,1
+42,LaLiga,Local,Top 6,5,,14.0,,1.73,88.4,113.4,3,2
+43,LaLiga,Local,Top 6,7,53.8,8.0,2.0,1.15,81.2,109.5,0,2
+44,LaLiga,Visitante,Resto,2,58.0,10.0,4.0,0.92,81.6,103.9,2,0
+45,Copa del Rey,Local,Resto,5,48.1,8.0,5.0,0.92,82.9,107.3,2,0
+46,Champions,Visitante,Resto,3,55.1,8.0,3.0,0.57,85.1,109.2,0,1
+47,LaLiga,Visitante,Resto,6,59.6,17.0,8.0,1.89,88.9,109.5,1,2
+48,LaLiga,Local,Top 6,7,55.1,12.0,5.0,1.46,83.5,108.1,1,3
+49,LaLiga,Visitante,Resto,7,52.8,10.0,3.0,1.34,85.1,,0,0
+50,Copa del Rey,Local,Resto,7,69.9,22.0,,2.06,90.6,115.9,4,0
+51,LaLiga,Visitante,Top 6,4,64.9,16.0,5.0,1.8,84.9,113.6,0,2
+52,Champions,Local,Resto,6,61.9,11.0,5.0,1.18,87.4,112.8,3,0
+53,LaLiga,Visitante,Top 6,6,62.1,15.0,5.0,1.55,87.6,110.7,2,1
+54,LaLiga,Visitante,Resto,8,69.9,20.0,10.0,1.7,93.9,114.9,1,0
+55,Champions,Visitante,Resto,6,67.1,27.0,11.0,2.82,,114.1,3,1
+56,LaLiga,Local,Resto,7,55.4,10.0,2.0,1.61,81.0,107.7,2,0
+57,LaLiga,Local,Resto,2,53.5,9.0,5.0,0.99,,109.1,1,0
+58,LaLiga,Local,Top 6,4,59.0,15.0,8.0,1.71,90.4,112.0,1,1
+59,LaLiga,Visitante,Resto,4,60.9,10.0,3.0,0.51,89.3,109.5,0,0
+60,LaLiga,Local,Top 6,6,53.4,10.0,5.0,1.09,83.6,110.6,0,2
